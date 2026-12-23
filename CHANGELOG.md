@@ -10,6 +10,12 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Declared for Canada and the United States only (`countries: ["CA", "US"]`):
+  the Gladys catalog of an instance located elsewhere no longer lists it in its
+  browse views (the search still finds it). Requires Gladys 5.3.0 or later.
+
 ### Added
 
 - First version of the Stelpro Maestro integration, created from the Gladys JavaScript template.
